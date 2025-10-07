@@ -1,0 +1,794 @@
+[
+  {
+    "question": "What method was primarily used for cellular abnormalities assessment in the study? [\"Flow Cytometry and ELISA\", \"High-throughput RT-RCR, RNA-Seq, and Flow Cytometry\", \"ELISA and Phage Immunoprecipitation-Sequencing\", \"RT-PCR, Immunoblotting, and Whole Genome Sequencing\"]",
+    "answer": "High-throughput RT-RCR, RNA-Seq, and Flow Cytometry."
+  },
+  {
+    "question": "What type of signaling pathway(s) were shown to be activated by GP33, a guinea pig CMV-encoded GPCR homolog, according to the study? [\"CRE- and NFκB-mediated signaling pathways\", \"NFAT- and NFκB-mediated signaling pathways\", \"CRE- and NFAT-mediated signaling pathways only\", \"NFκB-only signaling pathway\"]",
+    "answer": "CRE- and NFAT-, but not the NFκB-mediated signaling pathway\" (modified slightly to fit into the options provided)"
+  },
+  {
+    "question": "What method(s) did researchers use to quantify changes in gene expression levels during VZV infection of keratinocytes? [\"Real-time RT-PCR only\", \"RNA-seq analysis only\", \"Both real-time RT-PCR and RNA-seq analysis\", \"None of the above\"]",
+    "answer": "Both real-time RT-PCR and RNA-seq analysis"
+  },
+  {
+    "question": "What pathway is activated in HCMV-DB-infected HMECs according to the study, leading to the transformation of HMECs? [\"Proto-oncogene c-Myc\", \"Oncogenic pathway Ras\", \"STAT3 pathway\", \"Telomerase activity\"]",
+    "answer": "Proto-oncogene c-Myc"
+  },
+  {
+    "question": "Which mechanism(s) do the researchers report that the interferon-regulated miRNA, miR-342-5p, uses to target the sterol pathway in host macrophages? [\"Transcriptional targeting via a single transcription factor\", \"Post-transcriptional targeting of multiple mRNAs\", \"Enzymatic inhibition of key pathway enzymes\", \"All of the above\"] [\"Option A\", \"Option B\", \"Option C\", \"Option D\"]",
+    "answer": "All of the above"
+  },
+  {
+    "question": "Which biochemical pathway is activated by both lipoteichoic acid (LTA) and lipopolysaccharide (LPS) from periodontal pathogenic bacteria to facilitate oncogenic herpesvirus infection? [\"NF-κB only\", \"MAPK only\", \"Both MAPK and NF-κB\", \"None of the above\"]",
+    "answer": "Both MAPK and NF-κB"
+  },
+  {
+    "question": "Which RNA transcript among those analyzed by the researchers was found to have high expression levels that correlated directly with the quantity of EBV genomes in EBV-infected gastric cancer tissues? [\"EBER1\", \"EBNA2\", \"LMP1\", \"EBNA1\"]",
+    "answer": "EBNA1"
+  },
+  {
+    "question": "Which type of RNA sequencing (RNA-seq) technique was employed to analyze the transcriptome profiles in Epstein-Barr virus-transformed B lymphocytes (B-EBV cells)? [\"Microarray analysis\", \"Northern blotting\", \"Quantitative PCR\", \"Transcriptome profiling (RNA-seq)\"]",
+    "answer": "Transcriptome profiling (RNA-seq)"
+  },
+  {
+    "question": "Which category of proteins, as identified through mass spectrometry, was most represented among the >200 confirmed proteins associated with HIV-induced angiogenesis? [\"Cell cycle regulators\", \"Signaling enzymes involved in embryonic development\", \"Membrane transport proteins\", \"Cytokines involved in inflammation\"]",
+    "answer": "Signaling enzymes involved in embryonic development"
+  },
+  {
+    "question": "Which gene is responsible for regulating the transcription of sterol biosynthesis genes during an interferon-mediated antiviral response? [\"SREBF1\", \"SREBP2\", \"IFNAR1\", \"TYK2\"]",
+    "answer": "SREBP2"
+  },
+  {
+    "question": "What is the primary mechanism through which EBV-infected tumor cells establish an immune-suppressive environment within the tumor microenvironment? [\"Latent expression of EBV-encoded mRNAs only\", \"Establishment of a network of cytokine signaling pathways between tumor and bystander cells\", \"Release of soluble factors from tumor cells that inhibit lymphocyte activation\", \"Increased apoptosis of immune cells infiltrating the tumor\"]",
+    "answer": "Establishment of a network of cytokine signaling pathways between tumor and bystander cells."
+  },
+  {
+    "question": "In the context of Epstein-Barr virus (EBV)-infected cells, what is the likely consequence of ATM deficiency on EBV latency gene expression? [\"EBV latency genes would be upregulated in response to ATM deficiency\", \"EBV latency genes would remain unaffected by ATM deficiency\", \"Disruption of EBV latency genes such as EBNA-3A and EBNA-3C would occur due to ATM deficiency\", \"ATM deficiency would lead to downregulation of EBV latency genes\"]",
+    "answer": "Disruption of EBV latency genes such as EBNA-3A and EBNA-3C would occur due to ATM deficiency"
+  },
+  {
+    "question": "What type of real-time reverse transcription PCR was used to analyze gene expression in paired cerebrospinal fluid cells and peripheral blood mononuclear cells from patients with relapsing-remitting multiple sclerosis? [\"Taqman-based quantitative real-time PCR\", \"Single-strand conformation polymorphism (SSCP)\", \"Polymerase chain reaction (PCR)\", \"Taqman-based pre-amplification real-time reverse-transcription polymerase chain reaction (PreAmp RT-PCR)\"]",
+    "answer": "Taqman-based pre-amplification real-time reverse-transcription polymerase chain reaction (PreAmp RT-PCR)"
+  },
+  {
+    "question": "Which structural component of Epstein-Barr virus (EBV) incorporates the BPLF1 enzyme and is expressed during the late phase of lytic infection? [\"Option A\", \"Option B\", \"Option C\", \"Option D\"]",
+    "answer": "Option D"
+  },
+  {
+    "question": "Which of the following types of human pathogens is most likely to interfere with human transcription, translation, and DNA repair processes? [\"Intracellular bacteria\", \"Extracellular viruses\", \"Extracellular bacteria\", \"Pathobionts\"]",
+    "answer": "Intracellular pathogens"
+  },
+  {
+    "question": "What condition is required for efficient establishment of HSV-1 latency in the SCG-based neuron culture system? [\"Infection with HSV-1 alone\", \"Presence of non-neuronal cells\", \"Acyclovir treatment prior to infection\", \"Removal of nerve growth factor after infection\"]",
+    "answer": "Acyclovir treatment prior to infection"
+  },
+  {
+    "question": "What role does amyloid beta (Aβ) play in the pathogenesis of Alzheimer’s Disease when it comes to its interaction with herpes simplex virus type 1 (HSV-1)? [\"Amyloid beta promotes the replication of HSV-1\"] [\"Amyloid beta has no effect on HSV-1 replication\"] [\"Amyloid beta acts as an antimicrobial peptide (AMP) to inhibit HSV-1\"] [\"Amyloid beta enhances the virulence of HSV-1\"]",
+    "answer": "Amyloid beta acts as an antimicrobial peptide (AMP) to inhibit HSV-1"
+  },
+  {
+    "question": "Which of the following drugs is an FDA-approved compound that stabilizes HIF-1α and promotes lytic reactivation of Epstein-Barr virus? [\"L-mimosine\", \"MLN4924\", \"Ganciclovir\", \"Deferoxamine\"]",
+    "answer": "Deferoxamine"
+  },
+  {
+    "question": "Which molecular process is responsible for the decreased levels of MHC class I at the cell surface due to the presence of BILF1? [\"Lysosomal protease degradation alone\", \"Endoplasmic reticulum-associated degradation only\", \"Increased turnover and enhanced lysosomal protease degradation\", \"None of the above\"]",
+    "answer": "Increased turnover and enhanced lysosomal protease degradation"
+  },
+  {
+    "question": "What type of RNA polymerase transcribes the EBER 1 and 2 genes in the Epstein-Barr virus (EBV) genome? [\"RNA polymerase I\", \"RNA polymerase II\", \"RNA polymerase III\", \"RNA polymerase IV\"]",
+    "answer": "EBNA2"
+  },
+  {
+    "question": "What types of sequencing data (DNA-seq or RNA-seq) did the researchers use to analyze virus-induced cancers, focusing on the interaction between viruses and host cells? [\"RNA-seq only\", \"DNA-seq only\", \"Both DNA-seq and RNA-seq\", \"Microarray analysis\"]",
+    "answer": "Both DNA-seq and RNA-seq |"
+  },
+  {
+    "question": "To identify differential gene expression without the confounding effects of drug treatment and disease progression in BMPR2 mutation carriers, which cell type would you isolate for analysis? [\"Immune cells like T cells\", \"Stem cells\", \"Epithelial cells\", \"B-cells\"]",
+    "answer": "B-cells"
+  },
+  {
+    "question": "Which type of antibody response is induced by immunization with the combination of EBV envelope proteins gH/gL, gB and gp350? [\"Option A\", \"Option A (neutralizing) and Option B (cytotoxic)\", \"Option B (cytotoxic) only\", \"Neutralizing antibodies only\"]",
+    "answer": "Neutralizing antibodies only."
+  },
+  {
+    "question": "What is the role of the pyrin domain of the IFI16 protein in regulating its function during herpesvirus infection? [\"required for nuclear exclusion\", \"necessary for interactions with antiviral proteins PML and cGAS\", \"essential for inducing cytokines\", \"involved in oligomerization and localization to the nuclear periphery\"]",
+    "answer": "necessary for interactions with antiviral proteins PML and cGAS"
+  },
+  {
+    "question": "Which bioinformatics databases were used to identify potential targets of miR-501-3p? [\"TargetScan only\", \"miRanda only\", \"All of the options listed\", \"TarBase, miRTarBase, miR2Disease, miRecords, and miRWalk\"]",
+    "answer": "TarBase, miRTarBase, miR2Disease, miRecords, and miRWalk"
+  },
+  {
+    "question": "What type of cells are used to assess the limit of detection and confirmatory cutpoint for the IFN-γ ELISpot assay? [\"Peripheral blood lymphocytes\", \"Human peripheral blood mononuclear cells (PBMCs)\", \"Activated macrophages\", \"Natural killer cells\"]",
+    "answer": "Human peripheral blood mononuclear cells (PBMCs)"
+  },
+  {
+    "question": "Which type of bioinformatic analysis did the researchers use to identify significantly enriched pathways and biological processes among differentially expressed genes? [\"Gene Ontology (GO) enrichment analysis only\", \"Kyoto Encyclopedia of Genes and Genomes (KEGG) pathway database only\", \"Both Gene Ontology (GO) and Kyoto Encyclopedia of Genes and Genomes (KEGG) pathway databases were used\", \"Neither Gene Ontology (GO) nor Kyoto Encyclopedia of Genes and Genomes (KEGG) pathway databases were used\"]",
+    "answer": "Both Gene Ontology (GO) and Kyoto Encyclopedia of Genes and Genomes (KEGG) pathway databases were used."
+  },
+  {
+    "question": "Which type of molecular assay is commonly used to detect mutations in the PIK3R1 gene associated with APDS2, as shown in the NGS-based gene panel tests described in the study? [\"Polymerase Chain Reaction (PCR)\", \"Next-generation sequencing (NGS)\", \"DNA microarray analysis\", \"RNA sequencing\"]",
+    "answer": "Next-generation sequencing (NGS) "
+  },
+  {
+    "question": "What type of RNase is responsible for the oxidative stress-induced cleavage of tRNAs in T cells during TCR activation? [\"Angiogenin\", \"Ribonuclease A\", \"Xrn1\", \"RNase H1\"]",
+    "answer": "Angiogenin"
+  },
+  {
+    "question": "How do human cytomegalovirus proteins UL147A and US9 act together during HCMV infection? [\"Option A\", \"Option B\", \"Option C\", \"Option D\"]",
+    "answer": "additively"
+  },
+  {
+    "question": "Which HCMV clinical isolate-associated property was found to correlate with increased expression of the DNAM-1/CD226 ligand PVR/CD155? [\"Aggressiveness of HCMV isolates correlates with decreased expression of PVR/CD155\", \"Variable levels of genetic variability among HCMV isolates\", \"Fast-replicating ('aggressive') HCMV isolates\", \"Genetic instability is inversely correlated with PVR/CD155 expression\"]",
+    "answer": "Fast-replicating ('aggressive') HCMV isolates"
+  },
+  {
+    "question": "Which pathway(s) is/are significantly enriched among the 58 SDE genes found when comparing HIV/HCV-coinfected patients post-HCV eradication (HIV/HCV-f) versus pre-treatment (HIV/HCV-b)? [\"Epstein-Barr virus infection pathway only\", \"p53 signaling pathway only\", \"Both Epstein-Barr virus infection and p53 signaling pathways\", \"Neither pathway is significant\"]",
+    "answer": "Both Epstein-Barr virus infection and p53 signaling pathways"
+  },
+  {
+    "question": "What property distinguishes viral GPCRs expressed by human herpesviruses from those of host cells? [\"Different localization within cell membranes\", \"Distinct binding affinity to ligands\", \"Unique subcellular trafficking patterns\", \"Specific post-translational modification profiles\"]",
+    "answer": "Unique subcellular trafficking patterns"
+  },
+  {
+    "question": "At what stage after infection do chicken embryo lung cells show significant changes in gene expression in response to laryngotracheitis virus infection, according to the microarray analysis? [\"0 day post-infection\", \"1 day post-infection\", \"3 days post-infection\", \"Multiple stages post-infection\"]",
+    "answer": "Multiple stages post-infection"
+  },
+  {
+    "question": "Which marker showed a correlation between its expression levels and the recovery of CMV- and TB-specific T-cell responses in HIV-infected children treated with ART? [\"Programmed cell death 1 (PD-1)\", \"CD8 T cells\", \"Interferon-γ\", \"IL-2\"]",
+    "answer": "Programmed cell death 1 (PD-1)"
+  },
+  {
+    "question": "Which type of protein specified by HHV-8 has been implicated in promoting viral replication through modulation of cellular apoptosis? [\"viral interleukin-6 (vIL-6)\", \"viral interferon regulatory factor (vIRF)\", \"viral anti-apoptotic protein homologous to FLICE-inhibitory protein (FLIP)\", \"viral G protein-coupled receptor (vGPCR)\"]",
+    "answer": "viral anti-apoptotic protein homologous to FLICE-inhibitory protein (FLIP)"
+  },
+  {
+    "question": "During which phase of EBV infection do microRNAs show the highest level of differential regulation? [\"At the primary infection stage\", \"During chronic infection\", \"In the latent phase of infection\", \"At the time of initial clinical presentation\"]",
+    "answer": "At the time of initial clinical presentation"
+  },
+  {
+    "question": "What type of cells is most likely to infiltrate virus-positive tumors, based on the data presented in the abstract? [\"Activated macrophages\", \"Cytolytic T cells\", \"Dendritic cells\", \"Plasmacytoid dendritic cells\"]",
+    "answer": "Cytolytic T cells"
+  },
+  {
+    "question": "What method was used to evaluate the cytotoxic activity of the PSMA-specific, TGF-ß insensitive CD8+ T-cells against PC-3 and PC-3-PSMA cell lines? [\"Cr-51 labeling and scintillation counting\", \"GFP labeling and flow cytometry\", \"Lactate dehydrogenase release assay\", \"Cr51 release assay\"]",
+    "answer": "Cr51 release assay"
+  },
+  {
+    "question": "Which histological subset of diffuse large B-cell lymphoma is less likely to express programmed cell death-ligand 1 (PD-L1) in tumor cells? [\"Non-germinal center B-cell-like (GCB) subtype\", \"Germinal center B-cell-like (GCB) subtype\", \"Activated B-cell like (ABC) subtype\", \"T-cell rich B-cell lymphoma\"]",
+    "answer": "Germinal center B-cell-like (GCB) subtype"
+  },
+  {
+    "question": "What type of genetic variation occurs due to polymorphism of the major histocompatibility complex (MHC), which conditions the repertoire perturbation induced by a given immunological challenge? [\"Allelic variation\", \"Homozygosity\", \"Genetic drift\", \"Chromosomal mutation\"]",
+    "answer": "Allelic variation."
+  },
+  {
+    "question": "What type of genetic variation was analyzed in relation to antibody responses to CMV glycoprotein B vaccine? [\"Single nucleotide substitutions within introns\", \"Polymorphisms in non-coding RNA genes\", \"Single nucleotide polymorphisms in exonic regions of Toll-like receptors\", \"Point mutations within promoter regions of cytokine genes\"]",
+    "answer": "Single nucleotide polymorphisms in exonic regions of Toll-like receptors"
+  },
+  {
+    "question": "According to the study results, what type of genetic analysis did researchers use to examine associations between ~ 5 million genetic variants and antibody responses? [\"Single Marker Analysis\", \"Gene Expression Microarray\", \"Genome-Wide Association Studies\", \"Epigenetic Profiling\"]",
+    "answer": "Genome-Wide Association Studies"
+  },
+  {
+    "question": "Which type of PI3K catalytic subunit must be inhibited to block induction of the RAE-1 family of mouse NKG2D ligands upon murine cytomegalovirus (MCMV) infection? [\"p110β catalytic subunit\", \"p85 regulatory subunit\", \"p110α catalytic subunit\", \"Class IA PI3K kinase\"]",
+    "answer": "p110α catalytic subunit"
+  },
+  {
+    "question": "What type of inhibitor(s) specifically target the phosphorylation activity of the MAPK subfamily members JNK1/2/3, p38, and ERK1/2, and were used to block the activation of the MAPK/c-Jun signaling pathway in gastric carcinoma cells? [\"SB-202474\", \"SP600125\", \"PD98059\", \"U0126\"]",
+    "answer": "U0126\"] (Note: Actually, all of these options are MEK/ERK inhibitors; U0126 is often referred to as a general MEK/ERK inhibitor rather than a JNK/p38-specific inhibitor)"
+  },
+  {
+    "question": "Which epigenetic mechanism is primarily responsible for downregulating Bim in latently infected B cells infected with Epstein-Barris Virus? [\"DNA demethylation\", \"Histone deacetylation\", \"Histone methylation\", \"CpG methylation\"]",
+    "answer": "CpG methylation"
+  },
+  {
+    "question": "Which laboratory technique involves using small interfering RNA to reduce expression of a target gene, as used in studying the impact of silencing ANKRD1 on viral load and cytokine production? [\"RNA interference\", \"Small RNA-seq\", \"Quantitative RT-PCR\", \"CRISPR-Cas9 genome editing\"]",
+    "answer": "RNA interference"
+  },
+  {
+    "question": "Which method was used to investigate expression of 75 immune-related genes and 6 EBV genes associated with latent and lytic infection? [\"Enhanced PCR-based methods only\", \"Reverse transcription followed by qPCR\", \"Microarray hybridization\", \"Enhanced PCR-based methods and subsequent sequencing\"]",
+    "answer": "Enhanced PCR-based methods only"
+  },
+  {
+    "question": "Which type of virus has been reported to co-occur with CD274 rearrangements in the study described in the abstract? [\"Human Papillomavirus (HPV)-15\", \"Epstein-Barr virus (EBV)\", \"Retrovirus\", \"Influenza Virus\"] [\"Human Papillomavirus (HPV)-15\", \"Epstein-Barr virus (EBV)\", \"Retrovirus\", \"Influenza Virus\"]",
+    "answer": "Epstein-Barr virus (EBV)"
+  },
+  {
+    "question": "Which toll-like receptor is primarily responsible for recognizing and responding to the lytic form of Epstein-Barr virus (EBV) infection? [\"Toll-like receptor 2\", \"Toll-like receptor 4\", \"Toll-like receptor 8\", \"Toll-like receptor 9\"]",
+    "answer": "Toll-like receptor 8 (TLR8)"
+  },
+  {
+    "question": "What method of total RNA extraction would have allowed the researchers to obtain the best possible yield from the whole blood samples containing specific antigens? [\"Trizol-based phenol chloroform extraction\", \"Silica membrane-based column purification\", \"RNeasy-based spin-column procedure\", \"Guanidinium thiocyanate-phenol-chloroform method\"]",
+    "answer": "RNeasy-based spin-column procedure"
+  },
+  {
+    "question": "Which transcription factor mediates the upregulation of CEACAM1 expression in response to vIL-6 stimulation? [\"STAT1\", \"STAT2\", \"STAT3\", \"STAT4\"]",
+    "answer": "STAT3"
+  },
+  {
+    "question": "Which method was employed to alleviate morbidity and mortality of HSV1-infected mice? [\"Intravenous injection of antimiR-24\", \"Intramuscular injection of antimiR-24\", \"Intracranial injection of antimiR-24\", \"Subcutaneous injection of antimiR-24\"]",
+    "answer": "Intracranial injection of antimiR-24 End-of-answers"
+  },
+  {
+    "question": "What type of experimental technique was employed to map the genomic binding sites of the androgen receptor (AR) in the KSHV genome? [\"Chromatin Immunoprecipitation Sequencing (ChIP-seq)\", \"Polymerase Chain Reaction (PCR)\", \"Real-Time Quantitative Polymerase Chain Reaction (RT-qPCR)\", \"Electrophoretic Mobility Shift Assay (EMSA)\"]",
+    "answer": "Chromatin Immunoprecipitation Sequencing (ChIP-seq)"
+  },
+  {
+    "question": "What type of cellular modification triggers the internalization of CD45 from the plasma membrane during mouse cytomegalovirus infection? [\"Ubiquitination without tagging by ubiquitin ligases\", \"Tyrosine phosphorylation followed by dephosphorylation\", \"Phosphorylation of CD45 serine residues\", \"Interaction with Nedd4-like ubiquitin ligases via a PY motif\"]",
+    "answer": "Interaction with Nedd4-like ubiquitin ligases via a PY motif."
+  },
+  {
+    "question": "What type of virus subparticles engineered to deliver antigens directly into the cytosol for processing and presentation in the MHC class-I pathway were used in the TherVac protocol? [\"Enveloped, non-fusion competent subviral particles\", \"Non-enveloped, fusion-competent subviral particles\", \"Enveloped, fusion-competent subviral particles\", \"Non-enveloped, non-fusion competent subviral particles\"]",
+    "answer": "Enveloped, fusion-competent subviral particles."
+  },
+  {
+    "question": "Which type of receptor encoded by human cytomegalovirus (HCMV) has been identified to evade host immunosurveillance through thwarting Fcγ-mediated effector functions? [\"Decoy T-cell receptors\", \"Decoy Toll-like receptors\", \"Decoy Fcγ receptors\", \"Decoy Interferon receptors\"]",
+    "answer": "Decoy Fcγ receptors"
+  },
+  {
+    "question": "What EBV-encoded latent protein was found to upregulate PD-L1 expression in NK-92 cells via the NF-κB pathway? [\"Latent Membrane Protein 2\", \"Epstein-Barr Nuclear Antigen 3\", \"Epstein-Barr Virus-encoded RNA\", \"Latent Membrane Protein 1\"]",
+    "answer": "Latent Membrane Protein 1"
+  },
+  {
+    "question": "Which epigenetic mechanism is primarily responsible for silencing the expression of microRNA-126 during Marek's disease virus (GaHV-2) infection? [\"DNA demethylation\", \"Histone modification\", \"Hyper-methylation\", \"Epigenetic imprinting\"]",
+    "answer": "Hyper-methylation"
+  },
+  {
+    "question": "What type of chemical treatment did researchers use to maintain promoter demethylation in experiments involving ERV-K113 env expression in HEK293 and MZ1257RC cell lines? [\"5'-Guanine methylation inhibitor\", \"5'-Aza-thymidine\", \"5'-Aza-2'-deoxycytidine (Aza)\", \"DNA methyltransferase activator\"]",
+    "answer": "5'-Aza-2'-deoxycytidine (Aza)\"]  Correct! Thank you! -Judy"
+  },
+  {
+    "question": "Which pseudotype envelope protein was used to package the RabΔG-BC plasmid library? [\"Envelope protein of subgroup A (EnvA)\", \"Envelope protein of subgroup B (EnvB)\", \"Envelope protein of subgroup C (EnvC)\", \"Envelope protein of subgroup D (EnvD)\"]",
+    "answer": "Envelope protein of subgroup A (EnvA)"
+  },
+  {
+    "question": "Which type of regression analysis is used to select a subset of predictor variables for the construction of the prognostic model based on the identified immune-related genes? [\"Univariate linear regression\", \"Multivariate logistic regression\", \"Least Absolute Shrinkage and Selection Operator (LASSO) regression\", \"Polynomial regression\"]",
+    "answer": "Least Absolute Shrinkage and Selection Operator (LASSO) regression "
+  },
+  {
+    "question": "What type of genetic association analysis was used in the study to identify relationships between single nucleotide polymorphisms and rubella vaccination outcomes? [\"Tag-SNP approach\", \"Genome-wide association study\", \"Candidate gene study\", \"Linkage disequilibrium analysis\"]",
+    "answer": "Candidate gene study"
+  },
+  {
+    "question": "What method was used to assess quality control (QC) before RNA sequencing analysis? [\"CLC Genomics Workbench 10.5\", \"CLC Genomics Workbench 20.0\", \"Illumina Next Seq 500 QC software\", \"BioJupites QC module\"]",
+    "answer": "CLC Genomics Workbench 20.0"
+  },
+  {
+    "question": "Which type of mutation is described for the RIG-I gene variant rs3205166/Val800Val associated with measles-specific antibody variations in Caucasians? [\"Synonymous mutation\", \"Non-synonymous mutation\", \"Frameshift mutation\", \"Splice-site mutation\"]",
+    "answer": "Non-synonymous mutation"
+  },
+  {
+    "question": "What type of sequences, when substituted for the wild-type amino acids 834-841 of the Varicella-Zoster Virus Glycoprotein H cytoplasmic domain, did NOT significantly affect cell fusion activity? [\"Hydrophobic sequences\", \"Hydrophilic sequences\", \"Specific motifs\", \"V5 and cMyc tags\"]",
+    "answer": "V5 and cMyc tags"
+  },
+  {
+    "question": "What type of cell line is used as a feeder layer to expand NK cells for gene expression analysis? [\"Irradiated T-cell line\", \"EBV-transformed B-cell line\", \"Irradiated EBV-transformed lymphoblastoid cell line\", \"Non-irradiated stromal cell line\"]",
+    "answer": "Irradiated EBV-transformed lymphoblastoid cell line."
+  },
+  {
+    "question": "Which cytidine deaminase enzyme is responsible for inducing mutations in viral DNA through its conserved role in somatic hypermutation? [\"Option A\", \"Option B\", \"Option C\", \"Option D\"]",
+    "answer": "Option A"
+  },
+  {
+    "question": "Which type(s) of chemical modifications to the extracellular domain of EBV-BILF1 would inhibit its ability to downregulate major histocompatibility complex (MHC) class I? [\"Chemical modification of cysteine residues in TM-3\", \"Chemical modification of cysteine residues in the N terminus\", \"Binding of Zn+2 ions with an aromatic chelator\", \"Disruption of disulfide bridges between TM-3 and ECL-2\"]",
+    "answer": "Binding of Zn+2 ions with an aromatic chelator"
+  },
+  {
+    "question": "Which protein kinase activity must be inhibited to abolish MSRV-Env induction triggered by HHV-6A and CD46 engagement? [\"Protein kinase A\", \"Mitogen-Activated Protein Kinase (MAPK)\", \"Protein kinase C\", \"Casein Kinase II\"]",
+    "answer": "Protein kinase C"
+  },
+  {
+    "question": "What epigenetic modification promotes chromatin relaxation and transcriptional activation of IFN-λ receptor expression in a cell-type-specific manner? [\"Histone methylation\", \"Histone phosphorylation\", \"Histone acetylation\", \"DNA demethylation\"]",
+    "answer": "Histone acetylation"
+  },
+  {
+    "question": "Which type of adenoviral vector was used in the study to deliver the shRNA against TNFR1 to synovial lining cells? [\"Adenoviral vector containing a long hairpin RNA against TNFR1\", \"Adenoviral vector containing a short hairpin RNA against TNFR1\", \"Adenoviral vector expressing GFP only\", \"Adenoviral vector directing against NF-κB\"]",
+    "answer": "Adenoviral vector containing a short hairpin RNA against TNFR1"
+  },
+  {
+    "question": "Which treatment after cecal-ligation-and-puncture (CLP) resulted in increased numbers of NK-cells but not improved function? [\"IL-2 complex (IL-2c) therapy\", \"Corticosteroids administration\", \"Antibiotic treatment\", \"Lymphodepletion\"]",
+    "answer": "IL-2 complex (IL-2c) therapy"
+  },
+  {
+    "question": "Which chemotherapy drug combination does ectopic expression of DACT2 sensitize NPC cells to, according to the abstract? [\"Paclitaxel and gemcitabine\", \"Paclitaxel and 5-FU\", \"Cisplatin and doxorubicin\", \"Docetaxel and carboplatin\"]",
+    "answer": "Paclitaxel and 5-FU"
+  },
+  {
+    "question": "What type of assay was used to detect plasma antibodies that neutralized rhcmvIL-10 function in the described study? [\"ELISA\", \"Western Blot\", \"Immunofluorescence\", \"IL-12-based bioassay\"]",
+    "answer": "IL-12-based bioassay"
+  },
+  {
+    "question": "What type of cell signaling mechanism is induced by the expression of Kaposi's sarcoma-associated herpesvirus (KSHV) G protein-coupled receptor (vGPCR)? [\"Autophosphorylation and ligand-independent activation\", \"Paracrine signaling and chemokine-mediated attraction\", \"JAK/STAT pathway activation\", \"Gap junction communication and hemichannel formation\"]",
+    "answer": "Paracrine signaling and chemokine-mediated attraction"
+  },
+  {
+    "question": "Which technique was used to analyze intracellular protein expression in different cell subsets in the patient's blood sample? [\"Flow cytometry only\", \"Western blotting only\", \"Both flow cytometry and Western blotting\", \"Cell sorting followed by PCR amplification\"]",
+    "answer": "Both flow cytometry and Western blotting"
+  },
+  {
+    "question": "Which T cell receptor (TCR) signaling pathway is disrupted when pUL11 interacts with the receptor tyrosine phosphatase CD45? [\"Src family kinases are activated\", \"Lck is inactivated\", \"Phospholipase C gamma-1 is inhibited\", \"Calcium influx is increased\"]",
+    "answer": "Lck is inactivated"
+  },
+  {
+    "question": "In the context of EBV-induced carcinogenesis, what mechanism enables EBV-encoded oncoproteins to modulate cellular epigenetic machinery? [\"Hijacking of host cell transcription factors\", \"Direct interaction with histones\", \"Utilization of host epigenetic regulators\", \"Inhibition of DNA repair pathways\"]",
+    "answer": "Utilization of host epigenetic regulators"
+  },
+  {
+    "question": "Which type of genomic content is significantly higher in Qihe547 Aujeszky's disease virus than in other viral genomes? [\"G + A\", \"A + T\", \"G + C\", \"U + G\"]",
+    "answer": "G + C"
+  },
+  {
+    "question": "Which subset of T cells expresses both CD56 and NKG2D molecules, indicating potential TCR-independent activation in response to their ligands? [\"CD4+CD28nullCD56+CD57+ T cells\", \"CD8+CD28+CD56-NKG2A+ T cells\", \"CD4+CD25+CD127-FOXP3+ T cells\", \"CD8+CD28-CD56+NKG2D+ T cells\"]",
+    "answer": "CD8+CD28-CD56+NKG2D+ T cells"
+  },
+  {
+    "question": "What molecular feature enables Epstein-Barr virus (EBV)-encoded small RNA (EBER) to form double-stranded RNA (dsRNA)-like molecules? [\"Intergenic sequence\", \"Intramolecular base-pairing\", \"Stem-loop structure formation through intermolecular base-pairing\", \"Polyadenylation\"]",
+    "answer": "Stem-loop structure formation through intermolecular base-pairing"
+  },
+  {
+    "question": "What method did the researchers use to study the interaction between TLR4 signaling and KSHV-induced tumorigenesis? [\"Microarray analysis\", \"Western blotting\", \"RT-qPCR\", \"Co-immunoprecipitation\"]",
+    "answer": "RT-qPCR"
+  },
+  {
+    "question": "What is the primary concern regarding the expression of LIGHT on tumor cells in cancer vaccine development? [\"Interference with antitumor immunity\", \"Unexpected adverse events due to binding to other receptors\", \"Limited recognition by T cells\", \"Inability to stimulate T cell proliferation\"]",
+    "answer": "Unexpected adverse events due to binding to other receptors"
+  },
+  {
+    "question": "What is the specific type of RNA that has been implicated in the modulation of the host inflammatory immune response, favoring bacterial survival and persistence within the gastric mucosa during Helicobacter pylori infection? [\"MicroRNAs (miRNAs)\", \"Small interfering RNAs (siRNAs)\", \"Messenger RNAs (mRNAs)\", \"Transfer RNAs (tRNAs)\"]",
+    "answer": "MicroRNAs (miRNAs)"
+  },
+  {
+    "question": "What is the method described for detecting the presence of varicella-zoster virus (VZV) DNA in the serum samples of patients with systemic lupus erythematosus? [\"Polymerase Chain Reaction (PCR)\", \"Western Blotting\", \"Enzyme-Linked Immunosorbent Assay (ELISA)\", \"Fluorescence Microscopy\"]",
+    "answer": "Polymerase Chain Reaction (PCR) ^{1}"
+  },
+  {
+    "question": "What is the primary mechanism by which HCMV deubiquitinase targets anti-viral innate immune signaling pathways? [\"Deubiquitination of proteins involved in the JAK/STAT pathway\", \"Inhibition of NF-kappaB activation\", \"Deubiquitination of TRAF6, TRAF3, IRAK1, IRF7 and STING\", \"Activation of the PI3K/AKT signaling pathway\"]",
+    "answer": "Deubiquitination of TRAF6, TRAF3, IRAK1, IRF7 and STING."
+  },
+  {
+    "question": "What type of pathway is activated by the cyclic dinucleotide (CDN) 2’3’-cGAMP in human cells? [\"Type II Interferon pathway\", \"Stress Response Pathway\", \"Innate Immunity Response Pathway via STING\", \"Adaptive Immunity Response Pathway\"]",
+    "answer": "Innate Immunity Response Pathway via STING"
+  },
+  {
+    "question": "What type of vesicles released by infected human oral keratinocytes contain high levels of v-miRs and can transfer these miRs to other cells including macrophages? [\"Exosome-like particles\", \"Lysosomes\", \"Mitochondria-derived vesicles\", \"Endoplasmic reticulum-derived vesicles\"]",
+    "answer": "Exosome-like particles"
+  },
+  {
+    "question": "What mechanism(s) drive(s) the concerted evolution of the large internal repeat 1 of EBV (IR1)? [\"Recombination and breakpoint repair\", \"Gene conversion of small regions\", \"Interstrain recombination\", \"Allelic gene conversion changes the frequency of small regions within the repeat\"]",
+    "answer": "Gene conversion of small regions within the repeat but not close to the flanks."
+  },
+  {
+    "question": "What reporter viruses were engineered to track M2 protein expression in latently infected B cells during MHV68 infection? [\"M2-luciferase reporter viruses\", \"M2-GFP reporter viruses\", \"M2-β-galactosidase reporter viruses\", \"Two independent MHV68 M2 reporter viruses that track M2 protein expression\"]",
+    "answer": "Two independent MHV68 M2 reporter viruses that track M2 protein expression"
+  },
+  {
+    "question": "Which type of genetic alteration, typically caused by viruses, results in the addition of methyl groups to cytosine residues within CpG dinucleotides, leading to gene silencing in cells, including those infected with Epstein-Barr virus (EBV)? [\"DNA mutagenesis\", \"Epigenetic modification\", \"Point mutation\", \"Frameshift deletion\"]",
+    "answer": "Epigenetic modification"
+  },
+  {
+    "question": "What was the primary method used to optimize dendritic cell maturation and function in order to improve the generation of high-efficacy HPV-specific T cells? [\"Adding LPS alone\", \"Depleting CD8+ T cells only\", \"Using LPS and IFNγ together\", \"No optimization was needed\"]",
+    "answer": "Using LPS and IFNγ together."
+  },
+  {
+    "question": "What treatment method did researchers use to restore RERG expression in NPC cells? [\"Treating cells with 5-Aza-2’deoxycytidine alone\", \"Treating cells with trichostatin A alone\", \"Treating cells with 5-Aza-2’deoxycytidine in combination with trichostatin A\", \"None of the above treatments were effective\"]",
+    "answer": "Treating cells with 5-Aza-2’deoxycytidine in combination with trichostatin A"
+  },
+  {
+    "question": "Which of the following types of virus-encoded deubiquitinating protease has been shown to regulate innate immune or inflammatory signaling? [\"Only RNA viruses\", \"Only DNA viruses\", \"All viruses\", \"Specifically some DNA viruses like herpesviruses\"]",
+    "answer": "Specifically some DNA viruses like herpesviruses"
+  },
+  {
+    "question": "What type of immune status is most commonly associated with EBV-linked B-cell lymphoma? [\"Immunocompromised individuals\", \"Healthy individuals\", \"Individuals with chronic inflammation\", \"Patients with autoimmune disease\"]",
+    "answer": "Immunocompromised individuals"
+  },
+  {
+    "question": "In what type of mouse model was the efficacy of STAT3-NF-κB-TK/GCV suicide gene therapy system evaluated? [\"Orthotopic allogenic model\", \"Syngeneic xenograft model\", \"Autologous xenograft model\", \"Orthotropic MDA-MB-231 triple negative breast cancer mouse model\"]",
+    "answer": "Orthotropic MDA-MB-231 triple negative breast cancer mouse model."
+  },
+  {
+    "question": "What enzyme's activity is increased in MDA-MB-231 breast cancer cells exposed to human cytomegalovirus interleukin-10 (cmvIL-10)? [\"Matrix metalloproteinase-2 (MMP-2)\", \"Matrix metalloproteinase-3 (MMP-3)\", \"Urokinase plasminogen activator (uPA)\", \"Cathepsin D\"]",
+    "answer": "Matrix metalloproteinase-3 (MMP-3)  $\\boxed{[“Matrix\\ metalloproteinase\\-3\\ (MMP\\-3)”]}$."
+  },
+  {
+    "question": "Which newly identified component of the LMP1 signalosome contributes to the induction of p62-mediated selective autophagy? [\"Linear Ubiquitin Assembly Complex (LUBAC)\", \"Adaptor protein LIMD1\", \"Ubiquitin sensor and signaling hub p62\", \"TRAFs\"]",
+    "answer": "Ubiquitin sensor and signaling hub p62"
+  },
+  {
+    "question": "Which statement regarding the biological function of SUMO-modified JMJD2A is accurate according to the study? [\"JMJD2A is a tumor suppressor\", \"SUMO modification stabilizes JMJD2A's chromatin binding and enhances transcriptional repression\", \"JMJD2A has no role in cellular proliferation\", \"Inhibition of JMJD2A SUMOylation reduces cell growth\"]",
+    "answer": "SUMO modification stabilizes JMJD2A's chromatin binding and enhances transcriptional derepression"
+  },
+  {
+    "question": "Which T cell subset is characterized by the expression of PD-1 and is associated with persistent activation/exhaustion in the context of EBNA1-specific T cell responses in endemic Burkitt lymphoma? [\"CD45RA+CCR7+ TNAIVE-LIKE cells\", \"Central memory (TCM) and effector memory (TEM) T cell subsets\", \"Polyfunctional IFN-γ+IL-10+ CD4+ T cells\", \"IFN-γ+IL-17A+, IFN-γ+ and IL-17A+ CD8+ T cell subsets\"]",
+    "answer": "Central memory (TCM) and effector memory (TEM) T cell subsets."
+  },
+  {
+    "question": "According to the abstract, what brand name is given to Human Ezrin Peptide One (HEP1), a successful treatment for opportunistic infections in HIV-infected patients? [\"Gepon\", \"TEKKRRETVEREKE\", \"RepG3\", \"GEKKRRETVEREGG\"]",
+    "answer": "Gepon"
+  },
+  {
+    "question": "In which cellular compartment is the expression of SLAMF8 mainly localized to in gastrointestinal cancer? [\"Cytosol\", \"Mitochondria\", \"Endoplasmic reticulum\", \"Cell surface/macrophages\"]",
+    "answer": "Cell surface/macrophages"
+  },
+  {
+    "question": "What molecular mechanism is responsible for the enhanced transcription of tubular cell-intrinsic Fn14 observed when NETs formation is interrupted in combination with ITEM-2 therapy? [\"Dismantling of proteasome-mediated turnover of homeobox protein Hox-A5 (HOXA5)\", \"Upregulation of DNA methyltransferase 3a (DNMT3a)\", \"Inhibition of histone deacetylases (HDACs)\", \"Stabilization of HOXA5 by enhancing its phosphorylation\"]",
+    "answer": "Dismantling of proteasome-mediated turnover of homeobox protein Hox-A5 (HOXA5)"
+  },
+  {
+    "question": "What is one strategy by which HCMV evades NK-cell mediated cytotoxicity? [\"Option A\", \"Maintaining viral genome stability\", \"Impairing HLA Class I and II molecule expression\", \"Stimulating immunosuppressive cytokines\", \"Evading from natural killer (NK) cell-mediated cytotoxicity\"]",
+    "answer": "Evading from natural killer (NK) cell-mediated cytotoxicity"
+  },
+  {
+    "question": "What type of cell is typically used in experiments involving Kaposi's sarcoma-associated herpesvirus (KSHV) and miR-17-92 cluster regulation, such as those described in this study? [\"TIVectorial Immortalized Vascular Endothelial cells (TIVE cells)\", \"Human Embryonic Kidney cells (HEK293 cells)\", \"Mouse Embryo Fibroblasts (MEFs)\", \"Immortalized Human Bronchial Epithelial cells (HBE cells)\"]",
+    "answer": "TIVectorial Immortalized Vascular Endothelial cells (TIVE cells)"
+  },
+  {
+    "question": "Which method was specifically used to analyze the results from this study? [\"Microarray analysis\", \"Haplo.stats software version 1.5.2\", \"Real-time PCR\", \"Flow cytometry\"]",
+    "answer": "Haplo.stats software version 1.5.2"
+  },
+  {
+    "question": "Which type of autoantibodies are traditionally termed onconeural autoantibodies and are often associated with cancers? [\"Intracellular autoantibodies targeting glial antigens\", \"Cell-surface autoantibodies targeting neuronal antigens\", \"Intracellular autoantibodies targeting neuronal antigens\", \"Oncofetal autoantibodies targeting astrocytes\"]",
+    "answer": "Intracellular autoantibodies targeting neuronal antigens"
+  },
+  {
+    "question": "What is the primary mechanism limiting the broad applicability of adoptive T cell therapy (ACT) for CMV infection? [\"HLA matching limitations and lengthy manufacturing processes\", \"Risk of alloreactivity and CMV seropositive donor scarcity\", \"High cost of gene modification technology\", \"Difficulty isolating CMV-specific T cells\"]",
+    "answer": "Risk of alloreactivity and CMV seropositive donor scarcity"
+  },
+  {
+    "question": "What type of cellular damage is primarily responsible for the degradation of extracted RNA from kidney and spleen of sick fish? [\"Inflammation-induced DNA fragmentation\", \"Severe oxidative stress\", \"Tissue necrosis and subsequent cell lysis\", \"Mitochondrial dysfunction\"]",
+    "answer": "Tissue necrosis and subsequent cell lysis"
+  },
+  {
+    "question": "Which cellular pathway involves the activity of the host cell proteins HERC4 and SMURF2 in the context of the mechanism by which andrographolide restores the intracellular p53 level? [\"Ubiquitin-Proteasome Pathway\", \"Mitogen Activated Protein Kinases (MAPK)\", \"Phosphoinositide 3-Kinase (PI3K)/Akt\", \"Ubiquitin-Mediated Proteolysis Pathways\"]",
+    "answer": "\\boxed{[\"Ubiquitin-Mediated Proteolysis Pathways\"]}"
+  },
+  {
+    "question": "Which method was utilized to silence let-7 expression in the study? [\"miRNA knockout technique\", \"siRNA interference\", \"miRNA sponge technique\", \"antisense oligonucleotide knockdown\"]",
+    "answer": "miRNA sponge technique"
+  },
+  {
+    "question": "What is the primary reason why attenuated live MMR and/or VZV vaccines triggered severe reactions in the five patients with complete STAT1 deficiency? [\"Due to impaired IL-12 production\", \"Because they had pre-existing antibodies against the vaccine components\", \"As a result of their inability to mount a type I interferon response\", \"Following a reaction to adjuvants in the vaccine\"]",
+    "answer": "As a result of their inability to mount a type I interferon response\"]  This response will be graded based on its accuracy and relevance to the provided abstract."
+  },
+  {
+    "question": "What is the molecular marker indicative of an effector-like CD8 T cell phenotype among cells primed with RAE-1γMCMV? [\"KLRG1 only\", \"TCF1 only\", \"CD127 and Eomes co-expression\", \"Higher KLRG1 and lower CD127 expression\"]",
+    "answer": "Higher KLRG1 and lower CD127 expression"
+  },
+  {
+    "question": "Which type of cellular component can Cytomegalovirus infect to interfere with the reconstitution of protective immunity after hematopoietic cell transplantation? [\"Bone marrow (BM) epithelial cells\", \"Bone marrow (BM) endothelial cells\", \"Bone marrow (BM) stromal cells\", \"Bone marrow (BM) lymphocytes\"]",
+    "answer": "Bone marrow (BM) stromal cells."
+  },
+  {
+    "question": "Which signaling pathway is mentioned in the study as being enriched among the differently expressed RBPs in hepatocellular carcinoma? [\"RIG-I-like receptor signaling pathway\", \"p38 MAPK pathway\", \"PI3K/AKT signaling pathway\", \"ERK1/2 pathway\"]",
+    "answer": "RIG-I-like receptor signaling pathway"
+  },
+  {
+    "question": "What type of antibody fragment is used in the construction of the PD-L1 targeting BiTE described in the study? [\"Single-chain variable fragment (scFv)\", \"Monoclonal antibody\", \"Polyclonal antibody\", \"Chimeric antigen receptor (CAR)\"]",
+    "answer": "Single-chain variable fragment (scFv)"
+  },
+  {
+    "question": "Which type of immune cells in the vagina are primarily responsible for priming Th17 responses, according to the authors' findings? [\"CD8+ T cells\", \"Macrophages\", \"CD11c+ DCs\", \"Neutrophils\"]",
+    "answer": "CD11c+ DCs"
+  },
+  {
+    "question": "Which type of biochemical assay confirmed the interaction between NF-κB and its binding sites in the BART promoters? [\"Electron microscopy\", \"Western blot\", \"Fluorescence microscopy\", \"Electrophoretic mobility shift assay (EMSA)\"]",
+    "answer": "Electrophoretic mobility shift assay (EMSA)"
+  },
+  {
+    "question": "What method(s) were used to analyze CD8+ T cell responses to CMV in AAD patients and healthy controls seropositive for CMV antibodies? [\"IFN-γ ELISpot only\", \"HLA multimer technology and IFN-γ ELISpot\", \"CD107a based degranulation assay only\", \"Flow cytometry and Western blotting\"] [\"Option A\", \"Option B\", \"Option C\", \"Option D\"]",
+    "answer": "Option B"
+  },
+  {
+    "question": "What type of mechanisms are PIAS4-dependent recruitment to sites associated with HSV-1 genome entry reliant on? [\"SIM-independent mechanisms that are destabilized by ICP0\", \"SIM-independent mechanisms that are stabilized by ICP0\", \"SIM-dependent mechanisms that are destabilized by ICP0\", \"SIM-dependent mechanisms that are stabilized by ICP0\"]",
+    "answer": "SIM-dependent mechanisms that are destabilized by ICP0"
+  },
+  {
+    "question": "What is the primary mechanism through which systemic administration of telmisartan exerts its protective effect against alphavirus encephalitis in mice? [\"Inhibition of angiotensin II (Ang II) production in the CNS\", \"Blockade of NADPH oxidase (Nox)-derived reactive oxygen species (ROS) production\", \"Selective suppression of type-1 angiotensin receptor (AT1R) expression on microglia\", \"Enhanced clearance of infected cells via immune response activation\"]",
+    "answer": "Blockade of NADPH oxidase (Nox)-derived reactive oxygen species (ROS) production"
+  },
+  {
+    "question": "What mediator(s) associated with interferon-gamma (IFN-γ) signaling pathway were shown to be up-regulated in immune lymphocytes in response to vaccination with Francisella tularensis LVS? [\"IL-10\", \"T-bet and SOCS-1\", \"IL-22 and IL-18bp\", \"IL-6 and IL-12Rβ2\"]",
+    "answer": "T-bet"
+  },
+  {
+    "question": "What sequencing method was employed to analyze the intracellular miRNAs in stimulated B and CD4+ T cells? [\"Small RNA sequencing\", \"Next Generation Sequencing (mRNA-Seq)\", \"Quantitative Real-Time PCR (qRT-PCR)\", \"Polymerase Chain Reaction (PCR)\"]",
+    "answer": "Next Generation Sequencing (mRNA-Seq)"
+  },
+  {
+    "question": "Which type of cellular proteins, induced by interferons, are thought to contribute to the suppression of early Kaposi's sarcoma-associated herpesvirus (KSHV) lytic gene expression through their interaction with vIRF2? [\"IFN-stimulated glycoproteins\", \"Interferon-inducible transcription factors\", \"IFIT proteins 1-3\", \"Cytokine receptor proteins\"]",
+    "answer": "IFIT proteins 1-3"
+  },
+  {
+    "question": "Which of the following viruses has been most strongly associated with an increased risk of cancer development in primary immunodeficiency patients? [\"EBV only\", \"HHV only\", \"HPV only\", \"All three viruses have equal association with increased cancer risk\"]",
+    "answer": "All three viruses have equal association with increased cancer risk"
+  },
+  {
+    "question": "In the context of the study described, what effect do homozygous mutations in the IL2RB gene have on IL-2Rβ expression and function on natural killer cells compared to T lymphocytes? [\"T lymphocytes lack surface expression of IL-2Rβ while natural killer cells retain normal expression and function\", \"Natural killer cells lack surface expression of IL-2Rβ while T lymphocytes retain normal expression and function\", \"Both T lymphocytes and natural killer cells lose surface expression of IL-2Rβ\", \"T lymphocytes retain surface expression of IL-2Rβ while natural killer cells lose it\"]",
+    "answer": "Natural killer cells retained partial IL-2Rβ expression and function."
+  },
+  {
+    "question": "What type of viral receptor is necessary for the susceptibility of EBV-associated lymphoproliferative disease cells to oncolytic herpes simplex virus infection? [\"Nectin-1\", \"ICAM-1\", \"CD40L\", \"Toll-like receptor 9\"]",
+    "answer": "Nectin-1"
+  },
+  {
+    "question": "What molecular mechanism is primarily responsible for DOK1 gene silencing during Epstein-Barr Virus (EBV) infection? [\"Histone acetylation followed by DNA demethylation\", \"DNA methylation of the promoter region\", \"Tri-methylation of histone H3 at lysine 27 (H3K27me3)\", \"Chromatin remodeling facilitated by EBV-specific transcription factors\"]",
+    "answer": "Tri-methylation of histone H3 at lysine 27 (H3K27me3)"
+  },
+  {
+    "question": "What are some intrinsic signaling aberrations known to contribute to cell survival dysregulation in diffuse large B cell lymphoma (DLBCL)? [\"Aberrant PI3K/AKT signaling pathway\", \"Dysregulation of the MAPK/ERK pathway\", \"Both A and B\", \"Neither A nor B\"]",
+    "answer": "Both A and B"
+  },
+  {
+    "question": "What cellular pathway regulates the degradation of the bone morphogenetic protein receptor type II (BMPR-II) in response to Kaposi sarcoma-associated herpesvirus (KSHV) infection? [\"The proteasome pathway\", \"Autophagic pathway\", \"Lysosomal pathway\", \"Endocytic pathway\"]",
+    "answer": "Lysosomal pathway"
+  },
+  {
+    "question": "What is the primary mechanism by which human cytomegalovirus (HCMV) suppresses the cell surface expression of NKG2DLs despite their activation by HCMV immediate early (IE) functions? [\"Through direct interaction between IE proteins and NKG2DLs\", \"By preventing the transcription of NKG2DL-encoding genes\", \"Both the early and late phases of infection involve suppression of NKG2DLs via viral immune evasion functions\", \"Only viral late proteins are responsible for suppressing NKG2DLs\"]",
+    "answer": "Both the early and late phases of infection involve suppression of NKG2DLs via viral immune evasion functions."
+  },
+  {
+    "question": "What biochemical method was used to characterize the EBNA1 inhibitors described in the abstract? [\"Western blot\", \"Chromatin Immunoprecipitation (ChIP)\", \"ELISA\", \"Mass Spectroscopy\"]",
+    "answer": "Chromatin Immunoprecipitation (ChIP)"
+  },
+  {
+    "question": "What is the primary function of the major glycoprotein gp350 carried on engineered extracellular vesicles described in this study? [\"To induce apoptosis in malignant B cells\", \"To act as a decoy receptor preventing viral entry into host cells\", \"To target the engineered EVs to malignant B cells via specific interactions\", \"To stimulate the presentation of antigens to T-cells\"]",
+    "answer": "To stimulate the presentation of antigens to T-cells"
+  },
+  {
+    "question": "Which signaling pathway is activated by kaposin-B in the context of enhancing PROX1 mRNA stability? [\"p38/ERK pathway\", \"p38/MK2 pathway\", \"JNK/SAPK pathway\", \"PI3K/AKT pathway\"]",
+    "answer": "p38/MK2 pathway"
+  },
+  {
+    "question": "Which class of immunomodulatory drugs that inhibit tumor necrosis factor-alpha (TNF-α) has been associated with an increased risk of active tuberculosis and other granulomatous conditions? [\"Cytokine modulators\", \"TNF-α antagonists\", \"Chemoimmunotherapies\", \"Biological modifiers\"]",
+    "answer": "TNF-α antagonists"
+  },
+  {
+    "question": "What is the primary function of suppressor of cytokine signaling 3 (SOCS3) in the context of EBV-induced inhibition of IFNα secretion? [\"To activate the JAK/STAT pathway\", \"To inhibit the positive feedback loop of IFNα amplification\", \"To enhance the phosphorylation of IRF7\", \"To reduce the expression of SOCS1\"]",
+    "answer": "To inhibit the positive feedback loop of IFNα amplification"
+  },
+  {
+    "question": "Which type of mutation in IRF or STAT transcription factors typically results in increased susceptibility to herpes simplex encephalitis? [\"Gain-of-function mutation leading to reduced inflammation\", \"Loss-of-function mutation resulting in reduced cytokine production\", \"Gain-of-function mutation leading to enhanced antiviral response\", \"Dominant-negative mutation resulting in disrupted signaling\"]",
+    "answer": "Loss-of-function mutation resulting in reduced cytokine production"
+  },
+  {
+    "question": "What type of cellular compartment was found to be involved in the degradation of viral antigens after their uptake through gE-gI-dependent endocytosis? [\"Acidic endosomes only\", \"Lysosomes and acidic endosomes\", \"Mitochondria and peroxisomes\", \"Endoplasmic reticulum\"]",
+    "answer": "Lysosomes and acidic endosomes"
+  },
+  {
+    "question": "What is the function of the GRB2 protein in B cell receptor (BCR) signaling pathways targeted by Epstein-Barr virus (EBV) microRNAs? [\"Mediates phosphorylation events necessary for NF-kappaB activation\", \"Acts as a scaffold for signaling complexes involved in JAK/STAT pathway\", \"Regulates PI3K/AKT pathway by inhibiting PTEN\", \"Recruits MALT1 to the activated BCR complex\"]",
+    "answer": "Acts as a scaffold for signaling complexes involved in JAK/STAT pathway."
+  },
+  {
+    "question": "According to the abstract, what percentage of miRNAs in BC-3 cells are of viral origin? [\"Less than 50%\", \"More than 60%\", \"Exactly 70%\", \"Exactly 30%\"]",
+    "answer": "Exactly 70%"
+  },
+  {
+    "question": "What is the name of the adapter protein bridging TNIK's interaction with the C-terminus of LMP1? [\"TRAF2\", \"TRAF6\", \"IKKβ\", \"TAB2\"]",
+    "answer": "TRAF6"
+  },
+  {
+    "question": "Which kinase pathway is inhibited by the Akt inhibitor (V) that decreases the size of the stem cell side populations in LMP2A-expressing cells? [\"PI3K/AKT signaling pathway\", \"ERK/MAPK signaling pathway\", \"JAK/STAT signaling pathway\", \"NF-κB signaling pathway\"]",
+    "answer": "PI3K/AKT signaling pathway."
+  },
+  {
+    "question": "Which type of genetic modification is typically made to oncolytic herpes simplex virus (oHSV) to enhance its ability to evade the host's antiviral response and target cancer cells? [\"Deletion of housekeeping genes\", \"Insertion of oncogenes\", \"Deletion of genes involved in viral replication and immune evasion\", \"Point mutation of transcription factors\"]",
+    "answer": "Deletion of genes involved in viral replication and immune evasion."
+  },
+  {
+    "question": "Which transcription factor is directly regulated by the murine gammaherpesvirus M2 protein through the NFAT pathway? [\"Src kinase\", \"Interleukin-10 (IL-10)\", \"NFAT itself\", \"Interferon Regulatory Factor-4 (IRF4)\"]",
+    "answer": "Interferon Regulatory Factor-4 (IRF4)"
+  },
+  {
+    "question": "What is the specific role of extracellular heat shock protein 90 (csHsp90) in facilitating viral gene expression by KSHV during de novo infection? [\"It binds directly to viral capsids to enhance DNA delivery.\", \"It acts as a chaperone for viral envelope proteins to facilitate membrane fusion.\", \"It modulates mitogen-activated protein kinase (MAPK) activation to regulate viral transcription.\", \"It prevents viral replication by inducing apoptosis in infected cells.\"]",
+    "answer": "It modulates mitogen-activated protein kinase (MAPK) activation to regulate viral transcription."
+  },
+  {
+    "question": "What effect does HSV-P10 virus-mediated PTENα expression have on cellular protein kinase B signaling pathways? [\"Inhibits phosphorylation of AKT protein\", \"Activates PI3K/AKT signaling pathway\", \"Increases AKT-independent signaling\", \"Has no effect on PI3K/AKT signaling\"]",
+    "answer": "Inhibits phosphorylation of AKT protein"
+  },
+  {
+    "question": "Which method was used to quantify CD4 T cells in blood samples from patients with rheumatoid arthritis (RA) and seronegative spondylarthritis (SpA) in order to assess their response to Varicella zoster virus (VZV) antigen? [\"Flow cytometry using a monoclonal antibody\", \"Polyclonal stimulation with Staphylococcus aureus enterotoxin B (SEB)\", \"Western blot analysis of serum\", \"Enzyme-linked immunospot assay (ELISPOT)\"]",
+    "answer": "Polyclonal stimulation with Staphylococcus aureus enterotoxin B (SEB) ."
+  },
+  {
+    "question": "What is the mechanism through which KSHV upregulates PROX1 in BECs? [\"via activation of the Wnt/β-catenin pathway\", \"through phosphorylation of STAT5\", \"by downregulation of HEY1\", \"by direct binding of IL3Rα to the PROX1 promoter\"]",
+    "answer": "through phosphorylation of STAT5\"]  This answer choice matches the text in the abstract stating \"In BECs, KSHV upregulates IL3Rα and phosphorylates STAT5, which binds and activates the PROX1 promoter."
+  },
+  {
+    "question": "What bioinformatic tool was used to predict the location of the epitope on the gp350/220 protein sequence? [\"Discotope\", \"EpitopePredict\", \"Discotope BepiPred\", \"Protein BLAST\"]",
+    "answer": "Discotope BepiPred"
+  },
+  {
+    "question": "What type of histone modification results when HIF-1α and PARP1 form a PARylated complex at promoter regions of HIF-1α downstream targets, but is subsequently attenuated by PARP1 inhibition? [\"Accumulation of repressive histone marks\", \"Buildup of positive histone marks\", \"Loss of positive histone marks\", \"Presence of bivalent histone marks\"]",
+    "answer": "Loss of positive histone marks."
+  },
+  {
+    "question": "Which experimental model system allows researchers to study the effects of vIL-6 on tumor development, as described in the abstract? [\"Rag1-/- mice\", \"Rag2-/-γc-/- mice\", \"Immortalized human B cell lines alone\", \"Murine xenograft models without immunodeficiency\"]",
+    "answer": "Rag2-/-γc-/- mice\"] End of Question/Answer Format."
+  },
+  {
+    "question": "Which signaling molecule's levels are decreased upon LMP2A co-expression to restore normal B cell function in LMP1-expressing B cells? [\"TRAF3\", \"TRAF6\", \"TRAF2\", \"p38 MAPK\"]",
+    "answer": "TRAF2"
+  },
+  {
+    "question": "What is the primary mechanism by which microRNAs like those encoded by KSHV regulate target genes? [\"Through direct DNA methylation of promoter regions\", \"By inducing chromatin remodeling\", \"Through complementary base pairing with messenger RNA (mRNA)\", \"By activating transcription factor activity\"]",
+    "answer": "Through complementary base pairing with messenger RNA (mRNA)"
+  },
+  {
+    "question": "What type of gene expression is mediated by the HSV thymidine kinase (TK) gene used in HSV-mediated delivery for cancer treatment? [\"Gene silencing\", \"Antisense RNA transcription\", \"Transcriptional activation\", \"Suicide gene expression\"]",
+    "answer": "CTLA-4 inhibitory receptor"
+  },
+  {
+    "question": "What is the primary function of US28 encoded by human cytomegalovirus (HCMV) in establishing latent infection in monocytes? [\"Attenuate multiple cell signaling pathways\", \"Activate multiple cell signaling pathways\", \"Inhibit transcriptional regulation of viral genes\", \"Stimulate antigen presentation\"]",
+    "answer": "G protein-coupled receptor"
+  },
+  {
+    "question": "What type of sequencing technology was used to identify the next-generation sequencing data to prune false positives in the candidate GIGEN to obtain the real GIGENs? [\"Next Generation PCR\", \"Sanger Sequencing\", \"Whole Genome Amplification\", \"Next Generation Sequencing\"]",
+    "answer": "Next Generation Sequencing"
+  },
+  {
+    "question": "What is the primary function of the monomeric red fluorescent protein (mRFP1) motif incorporated into the triple mosaic adenovirus vector? [\"Targeting tumor cells for increased specificity\", \"Enhancing vector visualization and tracking through fluorescence imaging\", \"Providing a novel method for cancer cell killing\", \"Improving vector stability and shelf life\"]",
+    "answer": "Enhancing vector visualization and tracking through fluorescence imaging"
+  },
+  {
+    "question": "What type of cells are expanded in CMV-seropositive individuals with antineutrophil cytoplasmic antibody–associated vasculitis? [\"CD8+CD28null T cells\", \"CD4+CD28null T cells\", \"Macrophages\", \"Dendritic cells\"]",
+    "answer": "CD4+CD28null T cells"
+  },
+  {
+    "question": "What signaling molecules' phosphorylation status is affected by LMP1 in nasopharyngeal cancer cells leading to increased Igκ expression? [\"p38 MAPK\", \"c-Jun N-terminal kinases (JNK)\", \"phosphorylated ERKs (ERKs phosphorylation)\", \"phosphatidylinositol 3-kinase (PI3K)\"]",
+    "answer": "phosphorylated ERKs (ERKs phosphorylation)"
+  },
+  {
+    "question": "What is the consequence of the complete abolition of store-operated calcium entry (SOCE) in T cells due to a homozygous R429C point mutation in STIM1, as reported in the study? [\"Impaired cytokine production with no effect on antiviral T cell populations\", \"Normal T cell proliferation but decreased antiviral cytotoxicity\", \"Increased susceptibility to viral infections with normal antiviral cytotoxicity\", \"No impact on either T cell proliferation or antiviral cytotoxicity\"]",
+    "answer": "Increased susceptibility to viral infections with normal antiviral cytotoxicity"
+  },
+  {
+    "question": "Which cellular process(es) are directly influenced by HAUSP through its deubiquitinating activity? [\"Regulation of gene expression and protein function only\", \"DNA damage and repair processes, DNA dynamics and epigenetic modulations only\", \"Host-virus interactions and oncogenesis only\", \"Multiple cellular processes including regulation of gene expression and protein function, DNA damage and repair, host-virus interactions and oncogenesis\"]",
+    "answer": "Multiple cellular processes including regulation of gene expression and protein function, DNA damage and repair, host-virus interactions and oncogenesis."
+  },
+  {
+    "question": "What type of receptor molecules must be blocked to restore cytotoxic activity in SAP− CD8+ T cells when responding to antigen presentation by B cells? [\"SLAM receptors\", \"T-cell receptors\", \"Adhesion molecules\", \"C-type lectin-like receptors\"]",
+    "answer": "SLAM receptors"
+  },
+  {
+    "question": "What ligands bind directly to the herpesvirus entry mediator (HVEM) (TNFRSF14), leading to activation of inflammatory and inhibitory signaling pathways? [\"Lymphotoxin-like, exhibits inducible expression, and competes with herpes simplex virus glycoprotein D for HVEM\", \"TNF-related apoptosis-inducing ligand (TRAIL)\", \"Both Lymphotoxin-α and lymphotoxin-like, exhibits inducible expression, and competes with herpes simplex virus glycoprotein D for HVEM\", \"B and T lymphocyte attenuator (BTLA)\"]",
+    "answer": "Both Lymphotoxin-α and lymphotoxin-like, exhibits inducible expression, and competes with herpes simplex virus glycoprotein D for HVEM."
+  },
+  {
+    "question": "What is the effect of degrading the type I interferon receptor protein IFNAR1 on viral replication in MHV-68-infected cells? [\"Inhibits lytic replication but allows latent infection\", \"Has no effect on viral replication\", \"Reduces both lytic and latent replication\", \"Enhances lytic replication\"]",
+    "answer": "Inhibits"
+  },
+  {
+    "question": "Which type of immune response is suppressed by LIGHT-LTβR interactions during the first 7 days of Leishmania donovani infection? [\"CD8+ T cell response only\", \"CD4+ T cell function and TNF-dependent microbicidal mechanisms\", \"Dendritic cell IL-12/IL-23p40 production\", \"Macrophage phagocytosis only\"]",
+    "answer": "CD4+ T cell function and TNF-dependent microbicidal mechanisms\"] END OF QUESTION SET."
+  },
+  {
+    "question": "What type of deficiency in CD46 expression in RPE cells can contribute to the development of age-related macular degeneration (AMD)? [\"Activation of the alternative pathway of the complement system\", \"Activation of the classical pathway of the complement system\", \"Hyperactivation of the lectin pathway of the complement system\", \"Loss of complement regulatory proteins due to CD46 downregulation\"]",
+    "answer": "Loss of complement regulatory proteins due to CD46 downregulation"
+  },
+  {
+    "question": "In which type of tetramer is high-affinity CMV-CTL defined, characterized by a mutation at position 226 (q226a)? [\"Wild-type CMVNLVPMVATV-Pp65 tetramer\", \"a245v tetramer\", \"HLA-A*02:01 q226a mutant tetramer\", \"Medium-affinity CMV-CTL tetramer\"]",
+    "answer": "HLA-A*02:01 q226a mutant tetramer"
+  },
+  {
+    "question": "What are the locations of two newly discovered antigenic domains (AD) on glycoprotein B of human cytomegalovirus (HCMV) identified as targets of neutralizing antibodies? [\"Domain I, aa 1-132; Domain II, aa 339-500\", \"Domain I, aa 133-343; Domain II, a discontinuous domain, built from residues 121-132 and 344-438\", \"Domain I, aa 445-550; Domain II, aa 100-250\", \"Domain III, aa 200-400; Domain IV, aa 600-700\"]",
+    "answer": "Domain I, aa 133-343; Domain II, a discontinuous domain, built from residues 121-132 and 344-438"
+  },
+  {
+    "question": "Which type of cells are known to exhibit increased galectin-9 expression upon infection by various viruses including HCV, HBV, HSV, influenza virus, DENV, and HIV? [\"Immune effector cells\", \"Tumor cells\", \"Generalized epithelial cells\", \"Specialized vascular cells\"]",
+    "answer": "Immune effector cells"
+  },
+  {
+    "question": "What role do CD45+CD11b+GFP+ cells play in the regulation of corneal nerve degeneration in response to HSV-1 infection? [\"Inhibitory role in corneal nerve regeneration\", \"Depletion reduces corneal nerve damage and preserves corneal sensitivity\", \"No significant impact on corneal nerve structure and function\", \"Increased expression enhances inflammation and promotes corneal nerve degeneration\"]",
+    "answer": "Depletion reduces corneal nerve damage and preserves corneal sensitivity"
+  },
+  {
+    "question": "In the context of human oral keratinocytes infected with HSV-1, what role does the miR-H1 encoded by the virus play in regulating viral infection? [\"Prevents viral entry\", \"Regulates viral replication\", \"Has no effect on viral infection\", \"Regulates viral entry and infection\"]",
+    "answer": "Regulates viral entry and infection"
+  },
+  {
+    "question": "What type of genetic elements, identified within the cytomegalovirus (CMV) promoter, were found to drive prokaryotic expression of vaccine antigens? [\"Prokaryotic enhancers\", \"Eukaryotic silencers\", \"Bacterial promoters\", \"Transcription factors\"]",
+    "answer": "Bacterial promoters"
+  },
+  {
+    "question": "In what type of host model did researchers use anti-glycoprotein B monoclonal antibodies to study their protective capacity against human cytomegalovirus? [\"Immunocompetent BALB/c mice\", \"Murine CMV-infected cell culture\", \"Immune-deficient RAG-/- mice\", \"Cytokine-depleted C57BL/6 mice\"]",
+    "answer": "Immune-deficient RAG-/- mice."
+  },
+  {
+    "question": "In which type of histone modification do the authors observe deregulation in EBV-infected gastric epithelial cells, leading to enhancer dysfunction and tumorigenesis? [\"Histone acetylation\", \"Histone methylation\", \"Chromatin compaction\", \"Epigenetic silencing\"]",
+    "answer": "Histone methylation"
+  },
+  {
+    "question": "Which of the following pathways was found to be associated with the upregulated genes in classical Hodgkin lymphoma (cHL)? [\"Transcriptional regulation of histone modification\", \"Epstein-Barr virus infection\", \"B cell receptor signaling\", \"Wnt/β-catenin signaling\"]",
+    "answer": "Transcriptional misregulation in cancer"
+  },
+  {
+    "question": "Which characteristic of HF10's genomic structure distinguishes it from most engineered oncolytic viruses? [\"Non-engineered deletions and insertions accompanied by frame-shift mutations\", \"Engineered deletions and insertions accompanied by frame-shift mutations\", \"Natural expression of UL43, UL49.5, UL55, UL56, and latency-associated transcripts\", \"Lack of frame-shift mutations\"]",
+    "answer": "Non-engineered deletions and insertions accompanied by frame-shift mutations "
+  },
+  {
+    "question": "What type of prostaglandin does the endometrial epithelium switch to secreting due to infection in cows with uterine disease, and what mechanism mediates this change? [\"Switches to secreting PGF2α due to increased production of PGE2 via a cyclooxygenase-1 mediated mechanism\", \"Switches to secreting PGE2 due to a phospholipase A2 mediated mechanism\", \"Switches to secreting PGD2 due to a lipoxygenase-1 mediated mechanism\", \"Switches to secreting thromboxane A2 due to an arachidonate-5-lipoxygenase mediated mechanism\"]",
+    "answer": "Switches to secreting PGE2 due to a phospholipase A2 mediated mechanism."
+  },
+  {
+    "question": "What is the effect of removing ORF75A from the genome of murine gammaherpesvirus 68 (MHV68) on the ratio of particles to plaque-forming units (PFU)? [\"Decreased ratio of particles to PFU\", \"Increased ratio of particles to PFU\", \"No change in ratio of particles to PFU\", \"Variable ratio of particles to PFU depending on infection site\"]",
+    "answer": "Increased ratio of particles to PFU"
+  },
+  {
+    "question": "What is the primary mechanism through which KSHV affects the host cellular transcriptome? [\"Disrupting transcription factor binding sites\", \"Activating glycolysis and inhibiting gluconeogenesis\", \"Upregulating interferon signaling\", \"Downregulating lipid metabolism and upregulating fatty acid oxidation\"]",
+    "answer": "Downregulating lipid metabolism and upregulating fatty acid oxidation."
+  },
+  {
+    "question": "Which type of analysis did researchers use to build predictive models for diagnosing VZV reactivation based on CSF metabolite concentrations? [\"Random Forest Construction\", \"Cluster Analysis\", \"Principal Component Analysis\", \"Hierarchical Clustering\"]",
+    "answer": "Random Forest Construction"
+  },
+  {
+    "question": "What type of interaction between Nectin-1 and alphaherpesvirus occurs when Nectin-1 is expressed in its soluble form in transgenic mice? [\"Viral attachment only\", \"Neutralization of the virus through binding of Nectin-1 to surface glycoproteins\", \"Direct incorporation of Nectin-1 into the viral envelope\", \"No effect on viral infection\"]",
+    "answer": "Neutralization of the virus through binding of Nectin-1 to surface glycoproteins."
+  },
+  {
+    "question": "Which condition is necessary for the IE1 protein from human cytomegalovirus to mediate its effects on cellular gene expression? [\"tyrosine dephosphorylation of STAT1\", \"tyrosine phosphorylation of STAT1\", \"interferon-α receptor activation\", \"IFN-γ receptor activation\"]",
+    "answer": "tyrosine phosphorylation of STAT1"
+  },
+  {
+    "question": "How do EBV-encoded microRNAs regulate the host immune response during Epstein-Barr virus infection? [\"Regulating the activity of major histocompatibility complex (MHC) molecules\", \"Modulating the expression of interferons\", \"Targeting viral and host genes involved in the immune response\", \"Dysregulating the function of natural killer (NK) cells\"]",
+    "answer": "Targeting viral and host genes involved in the immune response."
+  },
+  {
+    "question": "What type of cytokine secretion by expanded human natural killer (NK) cells is enhanced upon co-culture with tumor targets such as K562 and renal cell carcinoma cells? [\"Interleukin-10 (IL-10)\", \"Granulocyte-macrophage colony-stimulating factor (GM-CSF)\", \"Tumor necrosis factor-alpha (TNFα)\", \"Transforming growth factor-beta (TGF-β)\"]",
+    "answer": "Granulocyte-macrophage colony-stimulating factor (GM-CSF)  ```python"
+  },
+  {
+    "question": "What mechanism(s) are described in the abstract for how Epstein-Barr virus-encoded microRNA (miRNA) can be transferred from infected cells to bystander cells? [\"Viral particles only\", \"Exosomes containing miRNA\", \"Defective viral particles and membrane-bound vesicles\", \"Cell-cell contact\"]",
+    "answer": "Defective viral particles and membrane-bound vesicles"
+  },
+  {
+    "question": "What effect would reducing the level of elongin B have on the monoubiquitination of histone H2B associated with the human cytomegalovirus genome? [\"Reduces the level of monoubiquitination\", \"Has no effect on the level of monoubiquitination\", \"Increases the level of monoubiquitination\", \"Enhances the specificity of monoubiquitination\"]",
+    "answer": "Reduces the level of monoubiquitination"
+  },
+  {
+    "question": "Which method was used to identify the target antigens of the monoclonal antibodies (mAbs) produced by the hybridoma library? [\"Immunofluorescence microscopy\", \"Western blot analysis\", \"Immunoprecipitation and mass spectrometry\", \"Fluorimetric assays\"]",
+    "answer": "Immunoprecipitation and mass spectrometry"
+  },
+  {
+    "question": "Which type of cells is predominantly affected during the early phase after haematopoietic stem cell transplantation (HSCT), leading to increased susceptibility to infections? [\"Neutrophils\", \"Dendritic cells\", \"Macrophages\", \"T-cells\"]",
+    "answer": "Neutrophils"
+  },
+  {
+    "question": "Which characteristic of the tree shrew's CR2 receptor facilitates its susceptibility to Epstein Barr Virus (EBV)? [\"Sequence divergence from humans\", \"Shared epitopes with other mammals\", \"Residue conservation with humans\", \"Species-specific post-translational modification\"]",
+    "answer": "Residue conservation with humans"
+  },
+  {
+    "question": "Which type of genetic sequencing analysis was used to examine the enrichment of histone H3 lysine 4 trimethylation (H3K4me3) marks in KSHV-transformed cells versus primary cells? [\"ChIP-on-chip\", \"RNA-seq\", \"Microarray analysis\", \"Chromatin immunoprecipitation sequencing (ChIP-seq)\"]",
+    "answer": "Chromatin immunoprecipitation sequencing (ChIP-seq)  End of example. ```python"
+  },
+  {
+    "question": "What molecular mechanism facilitates the transport of capsids during HSV-2 infection? [\"Host motor proteins only\", \"Viral ligands and host motor proteins together\", \"Autophagy alone\", \"Filopodia formation without host motor proteins\"]",
+    "answer": "Viral ligands and host motor proteins together"
+  },
+  {
+    "question": "What is a key mechanism underlying posttransplant lymphoproliferative disease (PTLD)? [\"Loss of tumor suppressor genes\", \"Disruption of cell cycle checkpoints\", \"Suppressed EBV-specific cytotoxic T cell response\", \"Uncontrolled mitosis\"]",
+    "answer": "Suppressed EBV-specific cytotoxic T cell response"
+  },
+  {
+    "question": "What type of immune response is primarily triggered when delivering immunostimulatory microbial agents into a tumor site using intratumoral immunotherapy? [\"Cell-mediated immunity\", \"Humoral immunity\", \"Innate immunity\", \"Adaptive immunity\"]",
+    "answer": "Innate immunity"
+  },
+  {
+    "question": "What type of assay did researchers use to detect the presence and quantify hsa-miR-210 expression, a HIF-target known to have pro-angiogenic and anti-apoptotic properties, in KSHV-infected cells? [\"Taqman assays\", \"Northern blot\", \"Real-time PCR\", \"Microarray analysis\"]",
+    "answer": "Taqman assays"
+  },
+  {
+    "question": "What is the name of the protein that was specifically chosen for expression by the researchers using the oncolytic herpes simplex virus (oHSV) to enhance immune-mediated antitumor activity? [\"CD8 effector-like population\", \"EphA2\", \"T-cell receptor\", \"Immunoglobulin G\"]",
+    "answer": "EphA2"
+  },
+  {
+    "question": "Which of the following CSF diagnostic tests involves the use of dyes to identify acid-fast bacteria such as Mycobacterium tuberculosis? [\"Ink staining\", \"Acid-fast staining\", \"Giemsa staining\", \"Gram staining\"]",
+    "answer": "Acid-fast staining"
+  },
+  {
+    "question": "The authors report the use of a custom designed array to detect the expression of both human and viral genes simultaneously. Which feature of this array would enable such dual detection? [\"Hybridization to immobilized cDNA targets\", \"Multiplexing of fluorescent dyes\", \"Complementary probes targeting human and viral mRNA\", \"Use of universal PCR primers\"]",
+    "answer": "Complementary probes targeting human and viral mRNA\"]  Was my response accurate?"
+  }
+]

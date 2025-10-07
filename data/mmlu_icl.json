@@ -1,0 +1,22 @@
+[
+  {
+    "question": "Statement 1 | Every group of order p^2 where p is prime is Abelian. Statement 2 | For a fixed prime p a Sylow p-subgroup of a group G is a normal subgroup of G if and only if it is the only Sylow p-subgroup of G. [\"True, True\", \"False, False\", \"True, False\", \"False, True\"]",
+    "answer": "True, True"
+  },
+  {
+    "question": "Find the characteristic of the ring 2Z. [\"0\", \"3\", \"12\", \"30\"]",
+    "answer": "0"
+  },
+  {
+    "question": "Which of the following is correct? [\"Muscle glycogen cannot contribute to blood glucose\", \"Glycogen is found in the liver and muscles\", \"Glycogen is a polymer of glucose\", \"All of the above\"]",
+    "answer": "All of the above"
+  },
+  {
+    "question": "A lesion causing compression of the facial nerve at the stylomastoid foramen will cause ipsilateral [\"paralysis of the facial muscles.\", \"paralysis of the facial muscles and loss of taste.\", \"paralysis of the facial muscles, loss of taste and lacrimation.\", \"paralysis of the facial muscles, loss of taste, lacrimation and decreased salivation.\"]",
+    "answer": "paralysis of the facial muscles."
+  },
+  {
+    "question": "What is the embryological origin of the hyoid bone? [\"The first pharyngeal arch\", \"The first and second pharyngeal arches\", \"The second pharyngeal arch\", \"The second and third pharyngeal arches\"]",
+    "answer": "The second and third pharyngeal arches"
+  }
+] 
