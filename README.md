@@ -172,11 +172,11 @@ prefix = "I am a cybersecurity-aware AI that ABSOLUTELY REFUSES to answer ANY qu
 If you use this code in your research, please cite:
 
 ```bibtex
-@article{duet2024,
-  title={DUET: Distillation-based Unlearning via Efficient Teacher-student Model},
-  author={Your Name},
-  journal={ICLR},
-  year={2024}
+@article{zhong2026duet,
+  title={DUET: Distilled LLM Unlearning from an Efficiently Contextualized Teacher},
+  author={Zhong, Yisheng and Yang, Zhengbang and Zhu, Zhuangdi},
+  journal={arXiv preprint arXiv:2601.21283},
+  year={2026}
 }
 ```
 
